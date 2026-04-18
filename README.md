@@ -1,60 +1,70 @@
-# Hi, I'm Nik Romaniuk
+# Hi, I'm Nik!
 
-## ![About Me](https://img.shields.io/badge/About%20Me-000000?style=for-the-badge&logo=readme&logoColor=white)
+## ![About Me icon](https://api.iconify.design/heroicons/user.svg?color=%23ffffff&width=22&height=22) About Me
 
-Software Development Student || Atlantic Technological University  
-Focused on Backend Development, System Design and Scalable Architectures  
-Seeking Software Engineering Internship (2026)
+Second-year Software Development student at Atlantic Technological University with a strong focus on backend development and system design. Seeking any IT Internship where I can apply and further develop my skills in a real-world environment!
 
 ---
 
-## ![Tech Stack](https://img.shields.io/badge/Tech%20Stack-000000?style=for-the-badge&logo=code&logoColor=white)
+## ![Tech Stack icon](https://api.iconify.design/heroicons/command-line.svg?color=%23ffffff&width=22&height=22) Tech Stack
 
 ### Languages
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Tools & Technologies
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-2F2F2F?style=for-the-badge&logo=unity&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![IntelliJ](https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 
 ---
 
-## ![Projects](https://img.shields.io/badge/Featured%20Project-000000?style=for-the-badge&logo=github&logoColor=white)
+## ![Projects icon](https://api.iconify.design/heroicons/academic-cap.svg?color=%23ffffff&width=22&height=22) Projects
 
 ### Memento Erdex  
-GitHub: https://github.com/NikRomaniuk/Memento-Erdex  
+Developing a Unity game focused on procedural generation and systems design, where player navigates a dynamically generated tree structure with environmental challenges and unique traversal (jump) mechanics
+<p>
+	<a href="https://github.com/NikRomaniuk/Memento-Erdex"><img src="https://img.shields.io/badge/GitHub-Memento--Erdex-181717?style=flat&logo=github&logoColor=white" alt="GitHub Repo"></a>
+</p>
 
-Unity-based project focused on procedural generation, system architecture and performance optimisation.
+### Technologies Used
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-2F2F2F?style=for-the-badge&logo=unity&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
-- Designed a recursive procedural generation system using seed-based logic  
-- Implemented chunk-based world loading for scalability and performance  
-- Applied object pooling to minimise runtime instantiation overhead  
-- Developed a custom Baker/Builder system for dynamic object reconstruction  
-- Used OOP principles and design patterns (Observer, Chain of Responsibility, Composite, modified Flyweight)  
-- Built and maintained the full system independently  
-
-Status: In active development (playable demo available)
-
----
-
-## ![Stats](https://img.shields.io/badge/GitHub%20Stats-000000?style=for-the-badge&logo=github&logoColor=white)
-
-![Nik's GitHub stats](https://github-readme-stats.vercel.app/api?username=NikRomaniuk&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NikRomaniuk&layout=compact&theme=radical)
+### Key Achievements:
+- Built a seed-based recursive procedural generation system to yield determined, unique environments
+- Implemented object pooling to reduce runtime instantiation and maintain smooth performance
+- Developed a custom pixel-art rendering shader (Sharp Bilinear) to preserve sharp visuals while reducing jitter
+- Engineered a custom Baker/Builder pipeline to serialize complex objects into data and reconstruct them dynamically at runtime for object pooling
+- Applied OOP principles and design patterns to improve scalability and long-term maintainability
 
 ---
 
-## ![Contact](https://img.shields.io/badge/Contact-000000?style=for-the-badge&logo=gmail&logoColor=white)
+## ![Stats icon](https://api.iconify.design/heroicons/chart-bar-square.svg?color=%23ffffff&width=22&height=22) Stats
 
-LinkedIn: https://www.linkedin.com/in/nik-romaniuk  
-Email: expifel@gmail.com  
+<p>
+	<img src="https://github-readme-stats.vercel.app/api?username=NikRomaniuk&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=CBA6F7&amp;border_color=9EEAF9" alt="GitHub stats">
+	&nbsp;&nbsp;&nbsp;&nbsp;
+	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikRomaniuk&amp;layout=compact&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;border_color=9EEAF9" alt="Top Languages">
+</p>
+
+---
+
+## ![Contact icon](https://api.iconify.design/heroicons/chat-bubble-left-right.svg?color=%23ffffff&width=22&height=22) Contact Me
+
+<p>
+	<a href="https://www.linkedin.com/in/nik-romaniuk"><img src="https://img.shields.io/badge/LinkedIn-Nik%20Romaniuk-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a><br>
+	<a href="mailto:g00468889@atu.ie"><img src="https://img.shields.io/badge/Student%20Email-g00468889%40atu.ie-0F8F8F?style=flat&logo=gmail&logoColor=white" alt="Student Email"></a><br>
+	<a href="mailto:expifel@gmail.com"><img src="https://img.shields.io/badge/Personal%20Email-expifel%40gmail.com-8B6BCF?style=flat&logo=gmail&logoColor=white" alt="Personal Email"></a>
+</p>
 
 ---
 
