@@ -2,7 +2,7 @@
 
 ## ![About Me icon](https://api.iconify.design/heroicons/user.svg?color=%23ffffff&width=22&height=22) About Me
 
-Second-year Software Development student at Atlantic Technological University with a strong focus on backend development and system design. Seeking any IT Internship where I can apply and further develop my skills in a real-world environment!
+Third-year Software Development student at Atlantic Technological University with a strong focus on backend development and system design. Seeking any IT experience where I can apply and further develop my skills in a real-world environment!
 
 ---
 
